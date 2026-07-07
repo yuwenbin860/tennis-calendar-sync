@@ -1,0 +1,22 @@
+# Secrets - never commit
+client_secret.json
+token.json
+*.json
+.env
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
